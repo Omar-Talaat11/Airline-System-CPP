@@ -519,6 +519,7 @@ std::shared_ptr<Reservation> FlightSystem::bookFlight(const std::shared_ptr<Pass
     
     ReservationManager R;
     auto booking = std::make_shared<Reservation>(p, myflight, std::stoi(seatNum), payMethod, payDetails, myflight->get_flight_cost());
+
     R.addBooking(booking);
     return booking;
     // return nullptr;

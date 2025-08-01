@@ -14,6 +14,7 @@ User::User(const std::string& n, const std::string& i, accessLevel l)
 
 const std::string& User::get_name() const
 {
+    std::cout<<"test "<<name<<std::endl;
     return name;
 }
 
@@ -258,7 +259,7 @@ loyalityManager::loyalityManager(std::shared_ptr<Passenger> user):currentUser(us
     std::string user_name = currentUser->get_name();
     std::replace(user_name.begin(), user_name.end(), ' ', '_');
     std::string file_name = "database/loyality_programs/"+user_name+ "_loyality.csv";
-
+    
     file.open(file_name, std::ios::in | std::ios::out | std::ios::app);
 
     // Check if file is empty

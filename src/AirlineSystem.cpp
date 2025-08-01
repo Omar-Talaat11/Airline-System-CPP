@@ -449,9 +449,8 @@ void AirlineSystem::AirlineSystem::agentBookFlight()
 
     auto reservation = flightSystem.bookFlight(user,true);
     flightSystem.update_flights();
-    
-    loyalityManager userLoyality(currentUser.get_user_object());
-    logSystem.logUserReport(Reports::UserLogTypes::Book,currentUser.get_user_object()->get_id());
+    loyalityManager userLoyality(user);
+    logSystem.logUserReport(Reports::UserLogTypes::Book,user->get_id());
     logSystem.logOperatoinalReport(Reports::OpLogTypes::Reservation_Made);
     logSystem.logOperatoinalReport(Reports::OpLogTypes::Revenue_Income,std::to_string(reservation->getCost()));
     userLoyality.add_discount_points((reservation->flight->get_flight_cost())/10);
