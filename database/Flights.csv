@@ -1,0 +1,10 @@
+123,Egypt,Spain,2023-12-15-08:30,2023-12-15-11:45,Boeing 737,180,Delayed,250
+234,USA,Canada,2023-12-20-07:00,2023-12-20-10:15,Airbus A320,150,Delayed,320
+345,Germany,France,2023-12-25-13:30,2023-12-25-15:00,Boeing 747,300,Scheduled,450
+456,Brazil,Argentina,2023-12-30-09:45,2023-12-30-12:30,Embraer E190,100,Canceled,210
+567,India,UAE,2024-01-02-22:00,2024-01-03-02:15,Boeing 777,220,Scheduled,390
+678,Japan,South Korea,2024-01-05-06:00,2024-01-05-08:00,Boeing 737,180,Delayed,310
+789,UK,Italy,2024-01-10-12:15,2024-01-10-14:30,Airbus A320,160,Scheduled,275
+890,Australia,New Zealand,2024-01-15-16:45,2024-01-15-21:00,Boeing 787,240,Canceled,520
+556,Egypt,Spain,2023-12-15-12:00,2023-12-15-14:30,Boeing737,220,Scheduled,200
+114,Egypt,Germany,2025-12-12-12:00,2025-12-12-14:00,Private,5,Scheduled,1000
