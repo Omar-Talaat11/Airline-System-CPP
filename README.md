@@ -68,18 +68,51 @@ cmake --build build
 
 ## File Structure
 ```
-├── CMakeLists.txt
-├── main.cpp
-├── include/
-│   ├── AirlineSystem.hpp
-│   ├── Aircraft.hpp
-│   ├── Flight.hpp
-│   └── ...
-├── src/
-│   ├── AirlineSystem.cpp
-│   ├── Aircraft.cpp
-│   ├── Flight.cpp
-│   └── ...
+│   AirlineSystem.exe
+│   CMakeLists.txt
+│   main.cpp
+│   README.md
+│
+├───build
+│
+├───database
+│   │   Aircrafts.csv
+│   │   boardings.csv
+│   │   Crew.csv
+│   │   Flights.csv
+│   │   MaintenanceLog.csv
+│   │   Reservations.csv
+│   │   Users.csv
+│   │   Waitlist.csv
+│   │
+│   ├───loyality_programs
+│   │
+│   └───reports
+│           maintenance.csv
+│           operational.csv
+│           user.csv
+│
+├───include
+│       Aircraft.hpp
+│       AirlineSystem.hpp
+│       boardingPass.hpp
+│       Flight.hpp
+│       maintenanceTracker.hpp
+│       reports.hpp
+│       Reservation.hpp
+│       Users.hpp
+│       waitList.hpp
+│
+└───src
+        Aircraft.cpp
+        AirlineSystem.cpp
+        boardingPass.cpp
+        Flight.cpp
+        maintenanceTracker.cpp
+        reports.cpp
+        Reservation.cpp
+        Users.cpp
+        waitList.cpp
 ```
 
 ## License
